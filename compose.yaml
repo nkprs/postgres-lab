@@ -1,4 +1,4 @@
-name: sql-trainner
+name: postgres-lab
 services:
   db:
     image: postgres:17.6-alpine
