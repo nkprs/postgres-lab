@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS lab.tree(id int PRIMARY KEY,parent_id int REFERENCES lab.tree);
+INSERT INTO lab.tree VALUES (1,NULL),(2,1),(3,1),(4,2),(5,4) ON CONFLICT DO NOTHING;

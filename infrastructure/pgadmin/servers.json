@@ -1,0 +1,1 @@
+{"Servers":{"1":{"Name":"Practice","Group":"Servers","Host":"db","Port":5432,"MaintenanceDB":"practice","Username":"student","SSLMode":"prefer"}}}
